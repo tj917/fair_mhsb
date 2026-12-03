@@ -1,0 +1,31 @@
+
+dag {
+library(theorytools)
+library(dagitty)
+
+sdt_pruned <- dagitty("
+dag {
+  addiction
+  gender_role
+  conflict
+  socialization
+  suicide
+  counselling
+  strategies
+  mens_health
+  masculinity
+  social_interaction
+  boys
+
+  addiction -> gender_role
+  gender_role -> conflict
+  conflict -> socialization
+  gender_role -> mens_health
+  gender_role -> suicide
+  suicide -> counselling
+  strategies -> counselling
+  masculinity -> counselling
+  masculinity -> mens_health
+  social_interaction -> mens_health
+  boys -> gender_role
+}
