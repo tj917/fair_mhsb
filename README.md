@@ -12,9 +12,9 @@ Explain what the theory can be reused for, and how.
 
 If you want to contribute to this project, please get involved. You can do so in three ways:
 
-1. **To discuss the current implementation and discuss potential changes**, file a 'GitHub' issue [here](NA/issues)
-2. **To directly propose changes**, send a pull request containing the proposed changes [here](NA/pulls)
-3. **To create a derivative theory**, please fork the repository [here](NA/fork)
+1. **To discuss the current implementation and discuss potential changes**, file a 'GitHub' issue [here](https://github.com/tj917/fair_mhsb/issues)
+2. **To directly propose changes**, send a pull request containing the proposed changes [here](https://github.com/tj917/fair_mhsb/pulls)
+3. **To create a derivative theory**, please fork the repository [here](https://github.com/tj917/fair_mhsb/fork)
 
 If you fork the repository, please cite this repository (see below), and add it as a related work (below and by adding the appropriate metadata on 'Zenodo').
 
